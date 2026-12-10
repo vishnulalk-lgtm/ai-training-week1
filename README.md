@@ -1,1 +1,3 @@
-# AI Training Week 1 - Team A
+# AI Training Week 1
+
+This repository contains Python and Data Engineering tasks.
