@@ -1,2 +1,1 @@
-# ai-training-week1
-python data engireering training by yoho technologies
+# AI Training Week 1 - Team A
